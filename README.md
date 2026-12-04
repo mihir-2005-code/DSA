@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/mihir-2005-code/DSA/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/mihir-2005-code/DSA/tree/master/0231-power-of-two) |
+| [0412-fizz-buzz](https://github.com/mihir-2005-code/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mihir-2005-code/DSA/tree/master/0415-add-strings) |
 | [1154-day-of-the-year](https://github.com/mihir-2005-code/DSA/tree/master/1154-day-of-the-year) |
 ## Bit Manipulation
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/mihir-2005-code/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/mihir-2005-code/DSA/tree/master/0020-valid-parentheses) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/mihir-2005-code/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0412-fizz-buzz](https://github.com/mihir-2005-code/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mihir-2005-code/DSA/tree/master/0415-add-strings) |
 | [0824-goat-latin](https://github.com/mihir-2005-code/DSA/tree/master/0824-goat-latin) |
 | [1154-day-of-the-year](https://github.com/mihir-2005-code/DSA/tree/master/1154-day-of-the-year) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/mihir-2005-code/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mihir-2005-code/DSA/tree/master/0415-add-strings) |
 ## Memoization
 |  |
