@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/mihir-2005-code/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mihir-2005-code/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mihir-2005-code/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/mihir-2005-code/DSA/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/mihir-2005-code/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mihir-2005-code/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mihir-2005-code/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/mihir-2005-code/DSA/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/mihir-2005-code/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/mihir-2005-code/DSA/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/mihir-2005-code/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mihir-2005-code/DSA/tree/master/0415-add-strings) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/mihir-2005-code/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/mihir-2005-code/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mihir-2005-code/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/mihir-2005-code/DSA/tree/master/0189-rotate-array) |
 | [0496-next-greater-element-i](https://github.com/mihir-2005-code/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mihir-2005-code/DSA/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/mihir-2005-code/DSA/tree/master/0542-01-matrix) |
